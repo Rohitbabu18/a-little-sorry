@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" class="is-locked">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>A little sorry</title>
+  <meta name="description" content="There is something I want to tell you…">
+  <meta name="theme-color" content="#120c24">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="A little sorry">
+  <meta property="og:description" content="There is something I want to tell you…">
+  <meta property="og:image" content="https://rohitbabu18.github.io/a-little-sorry/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/content.js" defer></script>
+  <script src="js/music.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body class="is-loading">
+
+  <!-- Atmosphere -->
+  <div class="sky" id="sky" aria-hidden="true">
+    <div class="sky__layer sky__night"></div>
+    <div class="sky__layer sky__dawn"></div>
+    <div class="sky__glow"></div>
+    <canvas class="sky__stars" id="stars"></canvas>
+    <div class="sky__hearts" id="floatHearts"></div>
+    <div class="sky__grain"></div>
+  </div>
+  <div class="fx" id="fx" aria-hidden="true"></div>
+
+  <!-- Loading -->
+  <div class="loader" id="loader" role="status">
+    <svg class="loader__heart" viewBox="0 0 64 58" aria-hidden="true">
+      <path d="M32 54S4 37.5 4 18.6C4 9.8 10.9 3 19.3 3c5.4 0 10.1 2.8 12.7 7.1C34.6 5.8 39.3 3 44.7 3 53.1 3 60 9.8 60 18.6 60 37.5 32 54 32 54z"/>
+    </svg>
+    <p class="loader__text">a moment…</p>
+  </div>
+
+  <!-- Replay curtain -->
+  <div class="curtain" id="curtain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <p class="chapter" id="chapter" aria-live="polite">
+      <span class="chapter__num" id="chapterNum">01 / 08</span>
+      <span class="chapter__name" id="chapterName">Prologue</span>
+    </p>
+    <button class="music-btn" id="musicBtn" type="button" aria-pressed="false">
+      <span class="music-btn__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+      </span>
+      <span class="music-btn__eq" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="music-btn__label" id="musicLabel">Play music</span>
+    </button>
+  </header>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <main id="main">
+
+    <!-- 1 · Prologue -->
+    <section class="intro" id="intro" data-chapter="Prologue" aria-labelledby="introTitle">
+      <p class="eyebrow enter" style="--d:.1s" data-text="intro.eyebrow"></p>
+      <h1 class="intro__title display enter" id="introTitle" style="--d:.35s" data-text="intro.title"></h1>
+      <p class="intro__sub enter" style="--d:.7s" data-text="intro.sub"></p>
+
+      <div class="envelope-wrap enter" style="--d:.95s">
+        <div class="envelope" id="envelope" aria-hidden="true">
+          <div class="envelope__back"></div>
+          <div class="envelope__letter">
+            <span class="envelope__note hand" data-text="intro.envelopeNote"></span>
+            <span class="envelope__lines"><i></i><i></i><i></i></span>
+          </div>
+          <div class="envelope__front"></div>
+          <div class="envelope__flap"></div>
+          <span class="envelope__seal">
+            <svg viewBox="0 0 32 29"><path d="M16 27S2 18.7 2 9.2C2 4.9 5.4 1.5 9.6 1.5c2.7 0 5.1 1.4 6.4 3.6 1.3-2.2 3.7-3.6 6.4-3.6 4.2 0 7.6 3.4 7.6 7.7C30 18.7 16 27 16 27z"/></svg>
+          </span>
+        </div>
+      </div>
+
+      <button class="btn btn--primary enter" id="openBtn" type="button" style="--d:1.2s" aria-controls="story" aria-expanded="false">
+        <span id="openLabel" data-text="intro.button"></span>
+        <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+      </button>
+      <p class="intro__hint enter" style="--d:1.45s" data-text="intro.hint"></p>
+    </section>
+
+    <div class="story" id="story" hidden>
+
+      <!-- 2 · The letter -->
+      <section class="letter" id="letter" data-chapter="The letter" aria-labelledby="letterTitle">
+        <h2 class="sr-only" id="letterTitle" tabindex="-1">The letter</h2>
+        <article class="paper" data-reveal>
+          <p class="paper__greeting hand" data-text="letter.greeting"></p>
+          <div class="paper__body" id="letterBody"></div>
+          <p class="paper__signoff" data-reveal data-text="letter.signoff"></p>
+          <p class="paper__signature hand" data-reveal data-text="letter.signature"></p>
+        </article>
+      </section>
+
+      <!-- 3 · If I could go back -->
+      <section class="goback" id="goback" data-chapter="If I could go back" aria-labelledby="gobackTitle">
+        <div class="goback__inner">
+          <div class="clock" data-reveal aria-hidden="true">
+            <svg viewBox="0 0 200 200">
+              <defs>
+                <radialGradient id="clockFace" cx="50%" cy="40%" r="65%">
+                  <stop offset="0" stop-color="#fff7f1" stop-opacity=".22"/>
+                  <stop offset="1" stop-color="#fff7f1" stop-opacity=".04"/>
+                </radialGradient>
+              </defs>
+              <circle cx="100" cy="100" r="92" fill="url(#clockFace)" stroke="rgba(255,240,235,.35)" stroke-width="1.2"/>
+              <g id="clockTicks"></g>
+              <path class="clock__trail" id="clockTrail" d=""/>
+              <g id="hourHand"><line x1="100" y1="104" x2="100" y2="58" class="clock__hour"/></g>
+              <g id="minuteHand"><line x1="100" y1="108" x2="100" y2="30" class="clock__minute"/></g>
+              <circle cx="100" cy="100" r="4.5" class="clock__pin"/>
+            </svg>
+            <p class="clock__caption">rewinding…</p>
+          </div>
+          <div class="goback__text">
+            <h2 class="display goback__title" id="gobackTitle" data-reveal data-text="goBack.title"></h2>
+            <ul class="goback__lines" id="gobackLines"></ul>
+            <p class="goback__closing" data-reveal data-text="goBack.closing"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 · What I wish I'd said -->
+      <section class="wishes" id="wishes" data-chapter="Unsaid" aria-labelledby="wishesTitle">
+        <h2 class="section-title" id="wishesTitle" data-reveal data-text="wishes.title"></h2>
+        <ol class="wishes__list" id="wishesList"></ol>
+      </section>
+
+      <!-- 5 · Little lights -->
+      <section class="lights" id="lights" data-chapter="Little lights" aria-labelledby="lightsTitle">
+        <h2 class="display section-heading" id="lightsTitle" data-reveal data-text="lights.title"></h2>
+        <p class="section-sub" data-reveal data-text="lights.sub"></p>
+        <div class="constellation" id="constellation" data-reveal>
+          <svg class="constellation__svg" viewBox="0 0 100 100" aria-hidden="true">
+            <defs>
+              <radialGradient id="heartGlow" cx="50%" cy="45%" r="60%">
+                <stop offset="0" stop-color="#ffd7a8" stop-opacity=".5"/>
+                <stop offset="1" stop-color="#f3a9b9" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <path class="constellation__fill" id="heartFill" d=""/>
+            <path class="constellation__outline" id="heartOutline" d="" pathLength="1"/>
+            <g id="heartDust"></g>
+            <g id="heartSegs"></g>
+          </svg>
+          <div id="starButtons"></div>
+        </div>
+        <div class="memory" aria-live="polite">
+          <p class="memory__count" id="memoryCount"></p>
+          <p class="memory__text" id="memoryText"></p>
+        </div>
+        <p class="lights__complete" id="lightsComplete" data-text="lights.complete"></p>
+      </section>
+
+      <!-- 6 · Mending -->
+      <section class="mend" id="mend" data-chapter="Mending" aria-labelledby="mendTitle">
+        <h2 class="display section-heading" id="mendTitle" data-reveal data-text="mend.title"></h2>
+        <p class="section-sub" id="mendSub" data-reveal data-text="mend.sub"></p>
+        <div class="mend__stage" data-reveal>
+          <button class="mend__heart" id="mendBtn" type="button" aria-label="Mend the heart: press and hold, or press Enter">
+            <svg class="mend__ring" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="56" class="mend__ring-bg"/>
+              <circle cx="60" cy="60" r="56" class="mend__ring-fg" id="mendRing"/>
+            </svg>
+            <svg class="mend__svg" viewBox="0 0 100 92" aria-hidden="true">
+              <defs>
+                <linearGradient id="heartGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#ffb3c4"/>
+                  <stop offset="1" stop-color="#d9577f"/>
+                </linearGradient>
+                <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#fff1c9"/>
+                  <stop offset=".5" stop-color="#f0c987"/>
+                  <stop offset="1" stop-color="#c9963f"/>
+                </linearGradient>
+                <clipPath id="halfL"><polygon points="0,0 50,0 50,19 45,32 55,44 46,56 54,68 50,88 50,100 0,100"/></clipPath>
+                <clipPath id="halfR"><polygon points="100,0 50,0 50,19 45,32 55,44 46,56 54,68 50,88 50,100 100,100"/></clipPath>
+              </defs>
+              <g class="mend__half" id="halfLeft"><path clip-path="url(#halfL)" fill="url(#heartGrad)" d="M50 88C22 66 4 50 4 30 4 15 15 5 28 5c10 0 18 6 22 14 4-8 12-14 22-14 13 0 24 10 24 25 0 20-18 36-46 58z"/></g>
+              <g class="mend__half" id="halfRight"><path clip-path="url(#halfR)" fill="url(#heartGrad)" d="M50 88C22 66 4 50 4 30 4 15 15 5 28 5c10 0 18 6 22 14 4-8 12-14 22-14 13 0 24 10 24 25 0 20-18 36-46 58z"/></g>
+              <polyline class="mend__seam" points="50,19 45,32 55,44 46,56 54,68 50,88" pathLength="1"/>
+              <path class="mend__shine" d="M22 18c-6 3-9 9-8 16"/>
+            </svg>
+          </button>
+          <p class="mend__hint" id="mendHint" aria-hidden="true">Press &amp; hold</p>
+        </div>
+        <div class="mend__after" id="mendAfter" aria-live="polite">
+          <p class="mend__after-text" data-text="mend.after"></p>
+          <p class="mend__note" data-text="mend.note"></p>
+        </div>
+      </section>
+
+      <!-- 7 · Promises -->
+      <section class="promises" id="promises" data-chapter="Promises" aria-labelledby="promisesTitle">
+        <h2 class="display section-heading" id="promisesTitle" data-reveal data-text="promises.title"></h2>
+        <p class="section-sub" data-reveal data-text="promises.sub"></p>
+        <div class="cards" id="cards"></div>
+        <p class="promises__note" id="promisesNote" aria-live="polite" data-text="promises.allRead"></p>
+      </section>
+
+      <!-- 8 · You matter -->
+      <section class="final" id="final" data-chapter="You matter" aria-labelledby="finalTitle">
+        <p class="eyebrow" data-reveal data-text="final.eyebrow"></p>
+        <h2 class="final__title display" id="finalTitle" data-reveal data-text="final.title"></h2>
+        <div class="final__lines" id="finalLines"></div>
+
+        <div class="lantern-stage" data-reveal>
+          <div class="lantern" id="lantern" aria-hidden="true"><span class="lantern__flame"></span></div>
+          <button class="btn btn--primary" id="lanternBtn" type="button">
+            <span data-text="final.lanternButton"></span>
+          </button>
+          <p class="lantern-hint" data-text="final.lanternHint"></p>
+        </div>
+
+        <div class="final__after" id="finalAfter" aria-live="polite">
+          <p class="final__last" data-text="final.last"></p>
+          <p class="final__signoff" data-text="final.signoff"></p>
+          <p class="final__signature hand" data-text="final.signature"></p>
+          <div class="final__actions">
+            <button class="btn btn--ghost" id="replayBtn" type="button">
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+              <span>Replay</span>
+            </button>
+            <button class="btn btn--ghost" id="shareBtn" type="button">
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>
+              <span id="shareLabel">Share</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer"><p data-text="footer"></p></footer>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">This little letter needs JavaScript to open. Please enable it and reload.</div>
+  </noscript>
+</body>
+</html>
