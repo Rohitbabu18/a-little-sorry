@@ -1,141 +1,155 @@
-/*
- * ─────────────────────────────────────────────────────────────
- *  ✏️  EDIT ME — every word on the page lives in this one file.
- * ─────────────────────────────────────────────────────────────
- *
- *  • Anything inside [square brackets] is a placeholder. It shows up on the
- *    page with a dashed underline so you can spot what is left to write.
- *    Replace the whole thing, brackets included, with your own words.
- *  • {her} and {me} are filled in automatically from herName / yourName.
- *  • Use \n inside a line for a line break.
- *  • Lists (paragraphs, lines, memories, promises…) can be longer or shorter —
- *    add or remove items and the page adapts.
- *  • Write it the way you would say it to her. Plain and true beats poetic.
- */
+
 window.APOLOGY = {
-  herName: "[Her name]",
-  yourName: "[Your name]",
+  herName: "Bettu",
+  yourName: "Rohit",
 
   meta: {
-    title: "A little sorry",
-    description: "There is something I want to tell you…",
+    title: "A Little Sorry, Bettu ❤️",
+    description: "A small letter from Rohit, with a lot of feelings.",
   },
 
-  // Optional: your own music file, e.g. "assets/our-song.mp3".
-  // Leave empty to use the soft built-in melody. Music never autoplays.
   music: { src: "" },
 
   share: {
-    text: "There is something I want to tell you…",
+    text: "Grumpy, there is something I want to tell you. A little letter from Rohit ❤️",
   },
 
   intro: {
-    eyebrow: "For {her}",
-    title: "There is something\nI want to tell you…",
-    sub: "It isn't much. But it's honest, and it's overdue.",
-    envelopeNote: "For {her}",
-    button: "Open the letter",
-    hint: "Take your time. Music is optional — the button is at the top.",
+    eyebrow: "For my Bettu ❤️",
+    title: "There is something\nI want you to know…",
+    sub: "Maybe I haven't said it the right way before. But today, I want to speak from my heart.",
+    envelopeNote: "Only for you, Bettu",
+    button: "Open my heart",
+    hint: "Take your time. Every word here is meant for you.",
   },
 
   letter: {
-    greeting: "Dear {her},",
+    greeting: "Dear Grumpy,",
+
     paragraphs: [
-      "I've started this letter more times than I can count. Every version tried to say too much, or said it too carefully. So I'll keep it simple, because you deserve simple and honest: I'm sorry.",
-      "I'm sorry for [what you did — name it plainly, in your own words, without softening it].",
-      "I know it hurt you. [How you understand it made her feel — use her words if she told you.] I'm not going to explain it away or ask you to see my side. Whatever was going on with me, it didn't give me the right to make you feel that way.",
-      "You didn't deserve that. Not for a single moment.",
-      "That's on me — fully. Not on the timing, not on the situation, and never on you.",
+      "I don't really know where to begin. I've thought about what I should say, how I should say it, and how I can make you understand what is in my heart. But honestly, no perfect words can undo the times I've hurt you. Still, I want to try. I'm genuinely sorry.",
+
+      "I'm sorry for my mistakes, for the things I said or did without thinking enough, and for the moments when I failed to understand your feelings. I know that my actions have hurt you, and I take responsibility for that.",
+
+      "You never deserved to feel hurt, ignored, misunderstood or unimportant because of me. Even if hurting you was never my intention, I understand that my intentions don't erase how you felt. I should have been more careful with your heart.",
+
+      "Sometimes I may not express myself properly. Sometimes I react when I should listen, or stay quiet when I should understand. But none of that is an excuse. I need to recognise my mistakes instead of expecting you to simply understand me.",
+
+      "Bettu, I'm not writing this to justify myself, make you feel guilty, or ask you to forget everything. I'm writing because you deserve an honest apology from me. I'm sorry for making you feel something that I never wanted you to experience.",
+      
+      "You matter to me. Your feelings matter. And I should have shown that better, not just through words, but through my behaviour."
     ],
-    signoff: "Honestly,",
+
+    signoff: "With a genuinely sorry heart,",
     signature: "{me}",
   },
 
   goBack: {
     title: "If I could go back…",
+
     lines: [
-      "I'd slow down and actually listen.",
-      "I'd choose my words with more care.",
-      "I'd think about how it would feel for you, first.",
-      "[One thing you would do differently in that moment]",
+      "I'd pause before reacting and think about how my words might make you feel.",
+      "I'd listen to understand instead of trying to explain myself.",
+      "I'd give your feelings the attention and importance they deserve.",
+      "I'd choose patience, understanding and kindness even in difficult moments.",
+      "Most importantly, I'd remember that someone else's feelings are not something to take lightly."
     ],
-    closing: "But I can't turn back the clock. I can only choose who I am from here.",
+
+    closing: "I cannot change what has already happened, Bettu. But I can learn from it, work on myself and make sure my actions become better than my apologies.",
   },
 
   wishes: {
-    title: "What I wish I'd said sooner",
+    title: "What I wish I'd told you sooner",
+
     items: [
-      "That your feelings were never an inconvenience to me.",
-      "That I notice so much more than I ever show.",
-      "That I'm grateful for [something about her you're truly grateful for].",
-      "That I'm sorry it took me this long to say any of this.",
+      "Your feelings are never too much. I want to understand them, even when I don't immediately know what to say.",
+      "You are special to me, Bettu. Not because everything is always perfect, but because you are simply you.",
+      "I'm grateful for your presence, our little conversations, our silly nicknames and all the ordinary moments that mean more than they seem.",
+      "Whether you're being Bettu, Mantu or our little Grumpy, every version of you deserves kindness and respect.",
+      "I wish I'd shown you more often that I notice, appreciate and value you.",
+      "And I wish my actions had made you feel as important as you really are to me."
     ],
   },
 
   lights: {
     title: "Little lights I carry",
-    sub: "Small moments that stayed with me. Tap each star.",
-    empty: "Tap a star to begin.",
+    sub: "Some people leave little moments in your heart. Tap each star.",
+    empty: "There are little things worth remembering. Tap a star.",
+
     memories: [
-      "[A moment with her you never want to forget]",
-      "[Something she does that always makes you smile]",
-      "[A place that will always remind you of her]",
-      "[A song, a joke or a word that belongs to the two of you]",
-      "[A time she was there for you when you needed it]",
-      "[Something about her you admire more than you've ever told her]",
+      "The little world hidden in the names Bettu, Mantu and Grumpy.",
+      "Our silly conversations and the little smiles they bring.",
+      "The ordinary moments that somehow become special when you're part of them.",
+      "The way even a small conversation with you can stay on my mind.",
+      "The comfort of being able to share thoughts, feelings and little everyday things.",
+      "The person you are, with all your different moods, expressions and beautiful imperfections."
     ],
-    complete: "Every one of these is part of why this matters so much to me.",
+
+    complete: "Maybe these moments seem small, but sometimes the smallest things find the biggest place in our hearts.",
   },
 
   mend: {
     title: "Some things don't mend overnight",
     sub: "Press and hold the heart.",
+
     after:
-      "I know words alone can't fix what I broke. I'm ready to do the slow, quiet work of earning your trust again — at whatever pace feels right to you, if and when it does.",
-    note: "In kintsugi, broken pottery is repaired with gold, so the mend becomes part of its story.",
+      "Bettu, I understand that an apology is only the beginning. Trust and feelings cannot be repaired by a beautiful letter or a few emotional sentences. I want to work on myself, understand where I went wrong and show you through consistent actions that I mean what I say. I won't expect everything to become okay overnight.",
+
+    note: "Like kintsugi, broken pottery can be repaired with gold. The cracks aren't hidden; they become part of its story. I know healing takes time, patience and care.",
   },
 
   promises: {
     title: "What I'm promising",
-    sub: "Not words to win you back — just how I mean to show up, whatever you decide. Tap each card.",
+
+    sub: "Not promises just to make you smile today. These are things I genuinely want to practise.",
+
     cards: [
       {
         icon: "listen",
         title: "To listen",
-        text: "To listen to understand you — not to reply, and not to defend myself.",
+        text: "I'll listen to understand what you're feeling, not just wait for my turn to explain myself."
       },
       {
         icon: "understand",
         title: "To understand",
-        text: "To ask how you feel, and to believe you when you tell me.",
+        text: "I'll try to understand your perspective before reacting. Your feelings deserve patience, not arguments."
       },
       {
         icon: "respect",
         title: "To respect",
-        text: "To respect your feelings, your time and your space — including if you need distance right now.",
+        text: "I'll respect your emotions, your decisions, your time and your personal space. I won't force you to feel or respond in a particular way."
       },
       {
         icon: "grow",
         title: "To show, not tell",
-        text: "To prove this through what I do, not what I say. [One specific, realistic change you will actually make.]",
-      },
+        text: "I'll work on controlling my reactions, communicating more thoughtfully and taking responsibility when I make a mistake. I want my actions to speak for me."
+      }
     ],
-    allRead: "I'd rather keep these quietly than say them loudly.",
+
+    allRead: "I don't want these promises to remain beautiful sentences on a screen. I want to practise them in real life.",
   },
 
   final: {
-    eyebrow: "One last thing",
-    title: "You matter.",
+    eyebrow: "One last thing, Bettu ❤️",
+
+    title: "You really do matter.",
+
     lines: [
-      "You don't have to reply to this. You don't have to forgive me, or decide anything at all.",
-      "Take all the time and space you need. Whatever you choose, I'll respect it.",
+      "I don't expect you to forget what happened just because I've written this letter. You don't have to reply, forgive me or make any decision right now.",
+
+      "Take whatever time and space you need. I respect your feelings, and I will respect your choice.",
+
+      "I just hope you know that I recognise where I went wrong, I'm genuinely sorry, and I want to become a better version of myself."
     ],
+
     lanternButton: "Send a little light",
-    lanternHint: "No reply needed — this one is just for you.",
-    last: "I just needed you to know that you matter to me — today, and whatever comes next.",
-    signoff: "Always rooting for you,",
-    signature: "{me}",
+    lanternHint: "No reply needed. Just a little something from my heart.",
+
+    last: "Bettu, whether you call me Rohit or Babulal, it's the same heart saying this: I'm sorry for hurting you. You deserve care, honesty, understanding and happiness. I truly wish you all of that.",
+
+    signoff: "With care, always rooting for you,",
+    signature: "Rohit (Babulal) ❤️",
   },
 
-  footer: "Made by hand, for one person.",
+  footer: "A little letter, written with honesty. From Rohit, for Bettu. ❤️",
 };

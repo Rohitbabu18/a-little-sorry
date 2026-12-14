@@ -921,6 +921,7 @@ section {
 }
 .card {
   position: relative;
+  display: block;
   min-height: 250px;
   padding: 0;
   border: 0;
@@ -932,15 +933,17 @@ section {
 }
 .card:focus-visible { outline-offset: 6px; border-radius: 22px; }
 .card__inner {
-  position: absolute;
-  inset: 0;
+  position: relative;
+  display: grid;
+  height: 100%;
+  min-height: inherit;
   transform-style: preserve-3d;
   transition: transform 0.9s var(--ease);
 }
 .card.is-flipped .card__inner { transform: rotateY(180deg); }
 .card__face {
-  position: absolute;
-  inset: 0;
+  position: relative;
+  grid-area: 1 / 1;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -990,7 +993,7 @@ section {
   text-transform: uppercase;
   color: var(--ink-faint);
 }
-.card__text { font-size: 1.22rem; font-weight: 500; line-height: 1.5; }
+.card__text { font-size: 1.16rem; font-weight: 500; line-height: 1.5; }
 .card__back .ph { color: #9a5a3d; text-decoration-color: rgba(154, 90, 61, 0.6); }
 .card__back .card__mark { font-family: var(--hand); font-size: 1.3rem; color: #b4365f; }
 .promises__note {
